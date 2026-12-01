@@ -7,6 +7,7 @@ Files relating to the Zoning Alignment Project
 - Analysis of 2026 proposed zoning:
   - [Here](https://a517dogg.github.io/ZAP/index.html).
   - This updates most of the below maps/visuals. Everything is on one page to make it easier to submit as a comment.
+  - Additional analysis on nonconformities [here](https://a517dogg.github.io/ZAP/response_zap_2026v2.html) after city Council had a second round of feedback.
 - Analysis of 2023 draft zoning:
   - Maps
     - Map of (some of the) non-conforming parcels in Low Density Residential in the proposed ZAP zoning: [https://a517dogg.github.io/ZAP/nonconformingMap.html](https://a517dogg.github.io/ZAP/nonconformingMap.html)
