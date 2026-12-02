@@ -272,7 +272,8 @@ nonconformingLDR <- conformings %>%
   )
 
 nonconformingMap <- leaflet(nonconformingLDR %>% st_transform(4326)) %>%
-  addProviderTiles(providers$CartoDB.Positron) %>%
+  # addProviderTiles(providers$CartoDB.Positron) %>%
+  addTiles() %>%
   addPolygons(
     data = zap_2026 %>% 
       filter(Zoning_2026 %in% c("LDR", "MDR")) %>% 
