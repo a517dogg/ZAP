@@ -314,7 +314,8 @@ downzoned <- parcelsJoin %>%
   )
 
 downzoneMap <- leaflet(downzoned %>% st_transform(4326)) %>% 
-  addProviderTiles(providers$CartoDB.Positron) %>% 
+  # addProviderTiles(providers$CartoDB.Positron) %>% 
+  addTiles() %>%
   addPolygons(
     popup = ~popup, 
     weight = ~weight,
@@ -369,7 +370,8 @@ nonconformingLDR <- conformings %>%
   )
 
 nonconformingMap <- leaflet(nonconformingLDR %>% st_transform(4326)) %>%
-  addProviderTiles(providers$CartoDB.Positron) %>%
+  # addProviderTiles(providers$CartoDB.Positron) %>%
+  addTiles() %>%
   addPolygons(
     data = zap_2026 %>% filter(Zoning_2026 == "LDR") %>% st_transform(4326),
     weight = .1, opacity = .1, color = "Grey"
@@ -438,7 +440,8 @@ changes_from_draft <- parcelsJoin %>%
   st_transform(4326)
 
 leaflet(changes_from_draft) %>%
-  addProviderTiles(providers$CartoDB.Positron) %>%
+  # addProviderTiles(providers$CartoDB.Positron) %>%
+  addTiles() %>% 
   addPolygons(weight = .2, opacity = .2, color = "Red", popup = ~popup)
 
 
